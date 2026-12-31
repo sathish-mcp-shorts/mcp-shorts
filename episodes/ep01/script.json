@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael", "speed": 1.08, "gap": 0.22, "tail": 1.0,
+  "lines": [
+    {"say": "Claude is smart. But on its own, it can't reach your database, or your internal tools."},
+    {"say": "The old fix? Custom glue code, for every app, and every tool. It gets messy fast."},
+    {"say": "MCP fixes that. The Model Context Protocol is an open standard for connecting AI apps to tools and data."},
+    {"say": "Think of it like a USB port. One standard plug, many devices."},
+    {"say": "Here's how it works. Claude talks to an MCP server. And the server talks to your files, your database, or your APIs."},
+    {"say": "A server can be tiny. This one is a few lines of Python. It gives Claude one tool: check an order's status."},
+    {"say": "Now ask: where is order ten forty-two? Claude calls your tool, and answers with your data.", "show": "Now ask: where is order 1042? Claude calls your tool, and answers with your data."},
+    {"say": "Next, we build this server from scratch. Subscribe, so you don't miss it."}
+  ]
+}
