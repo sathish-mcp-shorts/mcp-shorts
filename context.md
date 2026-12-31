@@ -7,7 +7,7 @@
 Folder names follow the numbers: episode 2 is `episodes/ep02`.
 
 ### MCP for Claude
-1. What is MCP (uploaded as private 2026-12-31: https://www.youtube.com/shorts/pES4Q6zKgiA)
+1. What is MCP (public since 2026-12-31: https://www.youtube.com/shorts/pES4Q6zKgiA). First day: 160 views, about 22 of 53 seconds watched
 2. Build your first MCP server in Python
 3. Connect your server to Claude Desktop
 4. Tools, resources and prompts: the difference
