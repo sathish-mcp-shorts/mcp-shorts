@@ -1,4 +1,8 @@
 # Changelog
+## 0.2.0 - 2026-12-31
+- Add the approved plan for the "Build an AI Blog Agent" series
+- Let episodes without code build, and run every `test_*.py` an episode has
+
 ## 0.1.0 - 2026-12-31
 - Add narration and rendering pipeline, setup and build scripts, and publishing rules
 - Add Episode 1 "What is MCP?"
