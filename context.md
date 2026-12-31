@@ -27,3 +27,6 @@ Folder names follow the numbers: episode 2 is `episodes/ep02`.
 16. Add a second agent that checks the article
 17. Make it wait for your approval
 18. Run the full blog agent
+
+## Long video
+Plan and dates: `docs/long-mcp-video.md`. Outline approved, script not written yet. It is separate from the numbered episodes, so the 3-day task must not make it.

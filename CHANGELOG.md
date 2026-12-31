@@ -1,4 +1,7 @@
 # Changelog
+## Unreleased
+- Add the approved outline for the long MCP guide video
+
 ## 0.2.0 - 2026-12-31
 - Add the approved plan for the "Build an AI Blog Agent" series
 - Shorten episodes to 35 to 40 seconds and show the result first
