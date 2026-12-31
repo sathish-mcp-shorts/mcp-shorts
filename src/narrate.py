@@ -18,12 +18,15 @@ from kokoro_onnx import Kokoro
 MAX_CAPTION_WORDS = 4
 
 
-def captions(text: str, start: float, duration: float) -> list[dict]:
+def captions(text: str, start: float, duration: float,
+             max_words: int = MAX_CAPTION_WORDS) -> list[dict]:
     """Split text into short captions, timed in proportion to their length."""
+    if type(max_words) is not int or max_words < 1:
+        raise ValueError(f"caption_words must be a whole number above 0, got {max_words!r}")
     chunks = []
     for phrase in re.split(r"(?<=[.?!,:])\s+", text):
         words = phrase.split()
-        count = -(-len(words) // MAX_CAPTION_WORDS)
+        count = -(-len(words) // max_words)
         # Spread words evenly so no caption is left with a single stray word.
         edges = [round(i * len(words) / count) for i in range(count + 1)]
         chunks += [" ".join(words[i:j]) for i, j in zip(edges, edges[1:])]
@@ -37,6 +40,8 @@ def captions(text: str, start: float, duration: float) -> list[dict]:
 
 def main(episode: Path, model: str, voices: str) -> None:
     script = json.loads((episode / "script.json").read_text())
+    # Wide videos can set "caption_words" in script.json; Shorts leave it out.
+    max_words = script.get("caption_words", MAX_CAPTION_WORDS)
     tts = Kokoro(model, voices)
     audio, lines, caps, clock, rate = [], [], [], 0.0, 24000
     for line in script["lines"]:
@@ -51,7 +56,7 @@ def main(episode: Path, model: str, voices: str) -> None:
             print(f"{clock:6.2f}s  {say}  /{tts.tokenizer.phonemize(say, 'en-us')}/")
             duration = len(samples) / rate
             sentences.append(clock)
-            caps += captions(show, clock, duration)
+            caps += captions(show, clock, duration, max_words)
             pause = np.zeros(int(script["gap"] * rate), dtype=samples.dtype)
             audio += [samples, pause]
             clock += duration + len(pause) / rate

@@ -24,7 +24,7 @@ Outline approved by the channel owner on 2026-12-31. The full script needs the o
 - Label drawn Claude Desktop screens as illustrations unless the owner supplies recordings.
 - The result comes first, each part ends with something that works, and the screen changes every 4 to 6 seconds.
 - Add YouTube chapters to the description. Upload as private.
-- The renderer currently makes tall video only, so wide support is needed first.
+- Build with `scripts/build.sh long/mcp-guide`. Copy the wide setup from `long/sample/` (see `README.md`), and keep scene content above 860px so it clears the captions.
 - GitHub refuses files over 100 MB: check the video size before committing.
 
 ## Dates
