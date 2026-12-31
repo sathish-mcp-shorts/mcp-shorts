@@ -1,6 +1,7 @@
 # Changelog
 ## Unreleased
 - Add the approved outline for the long MCP guide video
+- Add wide 1920x1080 videos with longer captions, a sample in `long/sample/`, and tests for the build tools
 
 ## 0.2.0 - 2026-12-31
 - Add the approved plan for the "Build an AI Blog Agent" series

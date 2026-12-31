@@ -3,3 +3,5 @@ voices*.bin
 .venv/
 __pycache__/
 voice.wav
+long/sample/sample.mp4
+long/sample/thumbnail.jpg
