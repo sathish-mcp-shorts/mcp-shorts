@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael", "speed": 1.1, "gap": 0.2, "tail": 0.8,
+  "lines": [
+    {"say": "Every school child needs notebooks. You could be the one who makes them."},
+    {"say": "But there is a catch. Most orders come just before school opens. So make stock early."},
+    {"say": "Here's how it's made. Rule the paper. Print the cover. Fold and bind. Then trim and pack."},
+    {"say": "And in quiet months? Make registers and diaries. Offices buy those all year."},
+    {"say": "Now the good side. Everyone knows this product. School notebooks have zero GST. And one school can order many."},
+    {"say": "The hard side? Paper is your biggest cost. Some buyers pay late. And unsold stock locks up your money."},
+    {"say": "So start small. Buy plain notebooks, add a school's name on the cover, and show one school this week."},
+    {"say": "Next up: cloth and jute bags."}
+  ]
+}
