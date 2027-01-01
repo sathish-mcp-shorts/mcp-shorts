@@ -18,6 +18,7 @@ Approved by the channel owner on 2027-01-01. Ten Shorts on the same channel, in 
 - `PUBLISHING_RULES.md` and the pacing in `AUTOMATION.md` apply. Build with `scripts/build.sh business/dayNN`.
 - Use a different layout and lesson in every video. YouTube does not pay for videos that look mass-produced.
 - Motivate people to start: open with what they can do, and end with one small step for this week. Requested by the owner.
+- Show the pros and cons of every business, about three each. Up to about 60 seconds is fine, so the 40 second limit in `AUTOMATION.md` does not apply here. Requested by the owner.
 - No promise of profit or income, and no pretend expert. Mark any sums on screen "Example numbers".
 - Show "AI voice · Educational, not financial advice" on screen from the first frame. Accent colour `#ffa04d`.
 - Check licences, loans, subsidies and product safety against official sources on the day each video is made, and link them in the description.

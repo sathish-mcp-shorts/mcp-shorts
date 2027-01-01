@@ -30,7 +30,7 @@ Folder names follow the numbers: episode 2 is `episodes/ep02`.
 
 ### Small Business Ideas for India (plan: `docs/business-ideas-series.md`)
 Ten separate Shorts in `business/dayNN`, not numbered episodes, so the 3-day task must not make them.
-- Day 1, leaf plates: built 2027-01-01. Days 2 to 10 wait until the owner likes day 1.
+- Built 2027-01-01: day 1 leaf plates, day 2 masala powder. Each waits for the owner's yes before it goes public.
 
 ## Long video
 Plan and dates: `docs/long-mcp-video.md`. Outline approved, script not written yet. The build tools support wide video; `long/sample/` is the working example. It is separate from the numbered episodes, so the 3-day task must not make it.

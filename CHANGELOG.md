@@ -1,6 +1,6 @@
 # Changelog
 ## Unreleased
-- Add the approved plan for the "Small Business Ideas for India" series and its first video, leaf plates
+- Add the approved plan for the "Small Business Ideas for India" series and its first two videos, leaf plates and masala powder
 - Add the approved outline for the long MCP guide video
 - Add wide 1920x1080 videos with longer captions, a sample in `long/sample/`, and tests for the build tools
 
