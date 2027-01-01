@@ -1,13 +1,13 @@
 {
-  "voice": "am_michael", "speed": 1.12, "gap": 0.22, "tail": 0.8,
+  "voice": "am_michael", "speed": 1.12, "gap": 0.18, "tail": 0.8,
   "lines": [
-    {"say": "These plates are just leaves, stitched and heat-pressed."},
-    {"say": "Since July 2022, India has banned single-use plastic plates, cups and spoons. But caterers still need something to serve on."},
-    {"say": "So here's the idea. Buy dried sahl leaves from a legal seller. Stitch them together. Then heat-press them into plates.", "show": "So here's the idea. Buy dried sal leaves from a legal seller. Stitch them together. Then heat-press them into plates."},
-    {"say": "Before you buy a machine, check three things. Can you get leaves all year? Some states limit the collecting months."},
+    {"say": "You can build a business from leaves. Stitch them, press them, sell them as plates."},
+    {"say": "Since July 2022, India has banned single-use plastic plates, cups and spoons. But caterers still need plates."},
+    {"say": "Here's how. Buy dried sahl leaves from a legal seller. Stitch them together. Then heat-press them into plates.", "show": "Here's how. Buy dried sal leaves from a legal seller. Stitch them together. Then heat-press them into plates."},
+    {"say": "Check three things first. Can you get leaves all year? Some states limit the collecting months."},
     {"say": "Will five caterers near you place a trial order?"},
     {"say": "And what does each plate cost, with power and waste?"},
-    {"say": "No steady leaves, no business. Test the supply first."},
+    {"say": "Then start small. Stitch ten by hand, and show one caterer this week."},
     {"say": "Next up: masala powder."}
   ]
 }

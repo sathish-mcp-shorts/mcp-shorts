@@ -1,10 +1,10 @@
 # Business ideas, day 1: YouTube upload details
 
 **Title**
-Leaf plates: check 3 things before you buy a machine #Shorts
+Start a leaf plate business: 3 checks before you buy a machine #Shorts
 
 **Description**
-Small business ideas for India, idea 1: plates made from sal leaves. Before spending on a machine, check your leaf supply, get trial orders, and work out your real cost per plate.
+Small business ideas for India, idea 1: plates made from sal leaves. Before spending on a machine, check your leaf supply, get trial orders, and work out your real cost per plate. Then start small: stitch ten plates by hand and show one caterer this week.
 
 Good to know:
 - Buy leaves from a legal seller. State rules on collecting forest leaves differ, so ask your forest department.

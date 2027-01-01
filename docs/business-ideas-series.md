@@ -17,6 +17,7 @@ Approved by the channel owner on 2027-01-01. Ten Shorts on the same channel, in 
 ## Rules for this series
 - `PUBLISHING_RULES.md` and the pacing in `AUTOMATION.md` apply. Build with `scripts/build.sh business/dayNN`.
 - Use a different layout and lesson in every video. YouTube does not pay for videos that look mass-produced.
+- Motivate people to start: open with what they can do, and end with one small step for this week. Requested by the owner.
 - No promise of profit or income, and no pretend expert. Mark any sums on screen "Example numbers".
 - Show "AI voice · Educational, not financial advice" on screen from the first frame. Accent colour `#ffa04d`.
 - Check licences, loans, subsidies and product safety against official sources on the day each video is made, and link them in the description.
@@ -24,4 +25,4 @@ Approved by the channel owner on 2027-01-01. Ten Shorts on the same channel, in 
 - Leaf plates: use sal leaves, not areca palm. The US FDA warned in May 2025 that natural chemicals in areca plates move into food.
 
 ## Posting
-Upload as private. The owner watches each video, then makes one public each day or sets publish dates in YouTube Studio. After day 10, compare the numbers with the MCP Shorts before making more.
+The owner asked for one video a day at 4 AM India time. Video 1 stays private until the owner has watched it and said yes. Have each later video ready before its slot, so the owner can look first. After day 10, compare the numbers with the MCP Shorts before making more.
