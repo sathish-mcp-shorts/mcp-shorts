@@ -31,8 +31,9 @@ Folder names follow the numbers: episode 2 is `episodes/ep02`.
 ### Small Business Ideas for India (plan: `docs/business-ideas-series.md`)
 Ten separate Shorts in `business/dayNN`, not numbered episodes, so the 3-day task must not make them.
 - Day 1 leaf plates: public since 2027-01-01, https://www.youtube.com/shorts/0AsJodhwCtU
-- Day 2 masala powder: approved, set to go public 2027-01-02 04:00 India time.
-- Day 3 school notebooks: built, waits for the owner's yes.
+- Day 2 masala powder: approved, set to go public 2027-01-02 04:00 India time. That post uses the old green cut; a deep red cut is built and replaces it only after the owner's yes.
+- Day 3 school notebooks: built in yellow and blue, waits for the owner's yes.
+- From day 2 on, each video has its own background colour (`business/series.css`), because the owner found the green too close to the MCP videos.
 - Tamil versions are planned. The owner wants their own voice, so the voice tool is being tested. Voice recordings must never be committed: this repository is public.
 
 ## Long video

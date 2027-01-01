@@ -20,7 +20,8 @@ Approved by the channel owner on 2027-01-01. Ten Shorts on the same channel, in 
 - Motivate people to start: open with what they can do, and end with one small step for this week. Requested by the owner.
 - Show the pros and cons of every business, about three each. Up to about 60 seconds is fine, so the 40 second limit in `AUTOMATION.md` does not apply here. Requested by the owner.
 - No promise of profit or income, and no pretend expert. Mark any sums on screen "Example numbers".
-- Show "AI voice · Educational, not financial advice" on screen from the first frame. Accent colour `#ffa04d`.
+- Show "AI voice · Educational, not financial advice" on screen from the first frame.
+- Do not use the green MCP background. Load `business/series.css` (sun rays) and give each video its own colours, matched to its product: day 2 deep red, day 3 yellow and blue. Requested by the owner.
 - Check licences, loans, subsidies and product safety against official sources on the day each video is made, and link them in the description.
 - Do not tell viewers to apply for a subsidy unless an official source shows it is open. PMEGP and PMFME looked closed in December 2026.
 - Leaf plates: use sal leaves, not areca palm. The US FDA warned in May 2025 that natural chemicals in areca plates move into food.

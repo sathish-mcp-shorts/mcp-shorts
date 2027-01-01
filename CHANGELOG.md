@@ -1,6 +1,7 @@
 # Changelog
 ## Unreleased
 - Add the approved plan for the "Small Business Ideas for India" series and its first three videos, leaf plates, masala powder and school notebooks
+- Give the business videos their own sun-ray background and per-video colours in `business/series.css`, so they no longer look like the MCP videos
 - Add the approved outline for the long MCP guide video
 - Add wide 1920x1080 videos with longer captions, a sample in `long/sample/`, and tests for the build tools
 
