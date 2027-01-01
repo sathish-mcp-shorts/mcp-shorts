@@ -4,6 +4,7 @@ Independent educational project, not affiliated with Anthropic.
 
 - `episodes/epNN/`: narration (`script.json`), visuals (`scenes.html`), on-screen code with its test, upload text (`metadata.md`) and the finished video.
 - `long/NAME/`: wide 1920x1080 videos, in the same format. `long/sample/` is a short working example.
+- `business/dayNN/`: Shorts about small business ideas in India, in the same format.
 - `src/`: narration, animation and rendering shared by all episodes.
 - `PUBLISHING_RULES.md`: checks every episode must pass. `AUTOMATION.md`: steps for producing the next one.
 
