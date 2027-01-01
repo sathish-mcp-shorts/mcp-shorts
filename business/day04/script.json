@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael", "speed": 1.1, "gap": 0.2, "tail": 0.8,
+  "lines": [
+    {"say": "Thin plastic carry bags are banned in India. Cloth and jute bags can take their place. You could make them."},
+    {"say": "But who will you sell to? Shops order many, but want a low price. People buy one, but may pay more for a nice design."},
+    {"say": "Here's how it's made. Cut the cloth. Print the design. Stitch the sides. Then add strong handles."},
+    {"say": "So who comes first? Try shops. Print the shop's name, and every bag becomes their advert."},
+    {"say": "Now the good side. One sewing machine can start it. Buyers use the bag again and again. And scraps can become small pouches."},
+    {"say": "The hard side? Plastic bags often cost less. Weak stitching breaks under weight. And damp can spoil jute."},
+    {"say": "So start small. Stitch five sample bags. Fill them with heavy shopping. Then show them to five shops this week."},
+    {"say": "Next up: homemade pickles."}
+  ]
+}
