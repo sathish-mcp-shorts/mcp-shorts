@@ -1,0 +1,15 @@
+{
+  "voice": "am_michael", "speed": 1.1, "gap": 0.2, "tail": 0.8,
+  "lines": [
+    {"say": "You can build a business from leaves. Stitch them, press them, sell them as plates."},
+    {"say": "Since July 2022, India has banned single-use plastic plates, cups and spoons. But caterers still need plates."},
+    {"say": "Here's how. Buy dried sahl leaves from a legal seller. Stitch them together. Then heat-press them into plates.", "show": "Here's how. Buy dried sal leaves from a legal seller. Stitch them together. Then heat-press them into plates."},
+    {"say": "Check three things first. Can you get leaves all year? Some states limit the collecting months."},
+    {"say": "Will five caterers near you place a trial order?"},
+    {"say": "And what does each plate cost, with power and waste?"},
+    {"say": "Now the good side. You can start by hand. Leaves are natural and break down. And plastic plates are banned."},
+    {"say": "The hard side? Hand stitching is slow. Local agents may pay low prices. And leaf supply can stop for months."},
+    {"say": "So start small. Stitch ten by hand, and show one caterer this week."},
+    {"say": "Next up: masala powder."}
+  ]
+}

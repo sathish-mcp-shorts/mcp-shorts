@@ -1,0 +1,7 @@
+/* File: series.css | Author: AI Assistant | Created: 2027-01-01
+   Purpose: Look for the business ideas Shorts, so they are easy to tell apart
+   from the green MCP videos. Load after theme.css. The sun rays stay the same in
+   every video; each video sets its own colours in :root, matched to its product.
+   --ray is the ray colour and --on-hot is the text colour on accent boxes. */
+body { background:radial-gradient(circle at 540px 790px, var(--bg) 0 180px, transparent 900px), repeating-conic-gradient(from 0deg at 540px 790px, var(--ray) 0 10deg, var(--bg) 10deg 20deg); }
+.hot { color:var(--on-hot); }

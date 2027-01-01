@@ -1,0 +1,13 @@
+{
+  "voice": "am_michael", "speed": 1.1, "gap": 0.2, "tail": 0.8,
+  "lines": [
+    {"say": "Your family masala recipe can become a small business. Grind it, pack it, sell it."},
+    {"say": "But register first. Since April 2026, basic food registration covers yearly sales up to one and a half crore rupees. The fee is one hundred rupees a year.", "show": "But register first. Since April 2026, basic food registration covers yearly sales up to ₹1.5 crore. The fee is ₹100 a year."},
+    {"say": "Here's how it's made. Clean the spices. Dry them well. Grind them without much heat. Then sieve and pack."},
+    {"say": "Always seal the pack. Loose spice powder is now banned in Maharashtra."},
+    {"say": "Now the good side. You can start with one masala. Dry powder keeps for months. And happy customers can buy again."},
+    {"say": "The hard side? Big brands fill the shelves. Moisture can spoil a batch. And every batch must be clean and pure."},
+    {"say": "So start small. Pick one masala, get registered, and ask ten families to taste it."},
+    {"say": "Next up: school notebooks."}
+  ]
+}
