@@ -32,7 +32,7 @@ Folder names follow the numbers: episode 2 is `episodes/ep02`.
 Ten separate Shorts in `business/dayNN`, not numbered episodes, so the 3-day task must not make them.
 - Day 1 leaf plates: public since 2027-01-01, https://www.youtube.com/shorts/0AsJodhwCtU
 - Day 2 masala powder (deep red): public since 2027-01-01, https://www.youtube.com/shorts/3KcZqByPs3M
-- Day 3 school notebooks (yellow and blue): approved, set to go public 2027-01-02 04:00 India time.
+- Day 3 school notebooks (yellow and blue): approved, but the 2027-01-02 04:00 post failed. Metricool now lets Free accounts publish only 4 YouTube videos a month, and January's 4 are used. The owner is choosing how to upload.
 - Day 4 cloth and jute bags (sky blue): approved, set to go public 2027-01-03 04:00 India time.
 - Metricool can hit its daily YouTube upload limit (it did on 2027-01-01 at 11:32). The limit resets at midnight Pacific, 13:30 India time in winter, so check each post after its slot and move it if it failed.
 - From day 2 on, each video has its own background colour (`business/series.css`), because the owner found the green too close to the MCP videos.
