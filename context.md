@@ -31,9 +31,10 @@ Folder names follow the numbers: episode 2 is `episodes/ep02`.
 ### Small Business Ideas for India (plan: `docs/business-ideas-series.md`)
 Ten separate Shorts in `business/dayNN`, not numbered episodes, so the 3-day task must not make them.
 - Day 1 leaf plates: public since 2027-01-01, https://www.youtube.com/shorts/0AsJodhwCtU
-- Day 2 masala powder (deep red): set to go public 2027-01-01 11:32 India time, one day early at the owner's request.
+- Day 2 masala powder (deep red): public since 2027-01-01, https://www.youtube.com/shorts/3KcZqByPs3M
 - Day 3 school notebooks (yellow and blue): approved, set to go public 2027-01-02 04:00 India time.
-- Day 4 cloth and jute bags (sky blue): built, waits for the owner's yes for 2027-01-03 04:00.
+- Day 4 cloth and jute bags (sky blue): approved, set to go public 2027-01-03 04:00 India time.
+- Metricool can hit its daily YouTube upload limit (it did on 2027-01-01 at 11:32). The limit resets at midnight Pacific, 13:30 India time in winter, so check each post after its slot and move it if it failed.
 - From day 2 on, each video has its own background colour (`business/series.css`), because the owner found the green too close to the MCP videos.
 - Tamil versions are planned. The owner wants their own voice, so the voice tool is being tested. Voice recordings must never be committed: this repository is public.
 
