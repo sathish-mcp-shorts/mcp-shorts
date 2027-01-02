@@ -1,0 +1,12 @@
+{
+  "voice": "am_michael", "speed": 1.08, "gap": 0.24, "tail": 0.8,
+  "lines": [
+    {"say": "Shipped. That answer came from my own MCP server. Let's build it in three steps.", "show": "Shipped. That answer came from my own MCP server. Let's build it in 3 steps."},
+    {"say": "Step one. Install the package, and give your server a name.", "show": "Step 1. Install the package, and give your server a name."},
+    {"say": "Step two. Write a normal Python function. Order number in, status out.", "show": "Step 2. Write a normal Python function. Order number in, status out."},
+    {"say": "Now add one line on top. That turns it into a tool an AI can call."},
+    {"say": "And write a clear description. Claude reads it to decide when to use your tool."},
+    {"say": "Step three. Run it, and ask for order ten forty-two. Shipped. It works!", "show": "Step 3. Run it, and ask for order 1042. Shipped. It works!"},
+    {"say": "Next, we connect it to Claude Desktop."}
+  ]
+}

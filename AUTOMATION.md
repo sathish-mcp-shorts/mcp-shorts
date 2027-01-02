@@ -8,6 +8,7 @@
 7. Check every item in `PUBLISHING_RULES.md`. If anything fails or is uncertain, stop and report it instead of uploading.
 8. Commit, push and open a pull request.
 9. Check that no post for this episode is already scheduled or published, then schedule it in Metricool as a private YouTube Short, not made for kids, about 10 minutes ahead. Use the video's raw GitHub address with the full commit ID.
+   - Metricool's free plan may refuse uploads after 4 YouTube videos in a month (seen 2027-01-02). If 4 are already published this month on the free plan, do not schedule: send the owner the video file, title and description to upload from the YouTube app.
 10. Confirm the status is Published, then give the owner the link and ask them to watch it with sound. Never make a video public.
 
 ## Pacing

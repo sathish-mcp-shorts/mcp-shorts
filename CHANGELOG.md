@@ -1,5 +1,7 @@
 # Changelog
 ## Unreleased
+- Add Episode 2 "Build your first MCP server in Python"
+- Add what to do when the Metricool monthly upload limit is reached
 - Add the approved outline for the long MCP guide video
 - Add wide 1920x1080 videos with longer captions, a sample in `long/sample/`, and tests for the build tools
 
