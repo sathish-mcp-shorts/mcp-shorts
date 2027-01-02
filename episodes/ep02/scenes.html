@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- File: scenes.html | Author: AI Assistant | Created: 2027-01-02
+     Purpose: Episode 2 visuals. One section per narration line; see src/player.js for cues. -->
+<html lang="en"><head><meta charset="utf-8"><title>Episode 2</title>
+<link rel="stylesheet" href="../../src/theme.css"><script src="../../src/player.js"></script>
+<style>
+.code { font-variant-ligatures:none; left:60px; width:960px; font-size:36px; line-height:1.9; padding:36px 40px; }
+.code div { min-height:1.9em; }
+.term { font-size:46px; line-height:1.7; }
+.step { position:absolute; left:80px; top:225px; font-size:46px; font-weight:800; color:var(--hot); }
+.step + h1 { top:295px; font-size:92px; }
+.mark { position:absolute; border:5px solid var(--hot); border-radius:16px; }
+.big { font-size:120px; line-height:1.3; font-weight:700; }
+</style></head><body>
+
+<section data-scene="0">
+<h1>I asked my <em>own server</em></h1>
+<div class="code term" data-at="0-9" style="top:540px;height:420px"><div><span style="color:var(--dim)">$</span> python ask.py</div><div class="s big">Shipped</div></div>
+<div class="box" data-at="2+0.2" style="left:60px;top:1030px;width:300px;height:150px">1. Name it</div>
+<div class="box" data-at="2+0.7" style="left:390px;top:1030px;width:300px;height:150px">2. Add a tool</div>
+<div class="box" data-at="2+1.2" style="left:720px;top:1030px;width:300px;height:150px">3. Run it</div>
+</section>
+
+<section data-scene="1">
+<div class="step">STEP 1</div><h1>Name your <em>server</em></h1>
+<div class="code" data-at="1+0" style="top:560px"><div><span style="color:var(--dim)">$</span> pip install mcp</div></div>
+<div class="note mono" data-at="1+1.1" style="left:84px;top:770px">server.py</div>
+<div class="code" data-at="1+1.1" style="top:830px"><div><b class="k">from</b> mcp.server <b class="k">import</b> MCPServer</div><div></div><div data-at="1+1.8">mcp = MCPServer(<span class="s">"orders"</span>)</div></div>
+</section>
+
+<section data-scene="2">
+<div class="step">STEP 2</div><h1>Write a <em>function</em></h1>
+<div class="code" data-at="0+0.3" style="top:560px"><div>ORDERS = {1042: <span class="s">"Shipped"</span>,</div><div>          1043: <span class="s">"Packing"</span>}</div></div>
+<div class="code" data-at="1+0.2" style="top:810px"><div><b class="k">def</b> <b class="f">order_status</b>(number: int) -&gt; str:</div><div>    <b class="k">return</b> ORDERS.get(number, <span class="s">"Unknown"</span>)</div></div>
+<div class="box mono" data-at="2+0" style="left:80px;top:1090px;width:330px;height:140px">1042</div>
+<svg><path data-draw data-at="2+0.6" stroke="#ffcf33" d="M430 1160 H640 M610 1130 L640 1160 L610 1190"/></svg>
+<div class="box mono s" data-at="2+1.1" style="left:660px;top:1090px;width:340px;height:140px">"Shipped"</div>
+</section>
+
+<section data-scene="3">
+<div class="step">STEP 2</div><h1>Make it a <em>tool</em></h1>
+<div class="code" data-at="0-9" style="top:670px;height:300px"><div data-at="0+0.5"><b class="f">@mcp.tool</b>()</div><div><b class="k">def</b> <b class="f">order_status</b>(number: int) -&gt; str:</div><div>    <b class="k">return</b> ORDERS.get(number, <span class="s">"Unknown"</span>)</div></div>
+<div class="mark" data-at="0+0.8" style="left:84px;top:706px;width:290px;height:72px"></div>
+<div class="note" data-at="0+1.0" style="left:410px;top:610px;color:var(--hot);font-weight:700">this one line</div>
+<div class="box" data-at="1+0.3" style="left:80px;top:1060px;width:400px;height:150px">Python function</div>
+<svg><path data-draw data-at="1+0.7" stroke="#ffcf33" d="M500 1135 H590 M565 1110 L590 1135 L565 1160"/></svg>
+<div class="box hot" data-at="1+1.0" style="left:610px;top:1060px;width:390px;height:150px">MCP tool</div>
+</section>
+
+<section data-scene="4">
+<div class="step">STEP 2</div><h1>Describe <em>the tool</em></h1>
+<div class="code" data-at="0-9" style="top:560px;height:368px"><div><b class="f">@mcp.tool</b>()</div><div><b class="k">def</b> <b class="f">order_status</b>(number: int) -&gt; str:</div><div data-at="0+0.4">    <span class="s">"""Get the status of an order."""</span></div><div>    <b class="k">return</b> ORDERS.get(number, <span class="s">"Unknown"</span>)</div></div>
+<div class="mark" data-at="0+0.9" style="left:170px;top:732px;width:740px;height:72px"></div>
+<div class="bubble me" data-at="1+0.2" style="right:80px;top:980px;font-size:42px">Where is order 1042?</div>
+<div class="bubble ai" data-at="1+1.5" style="left:80px;top:1110px;font-size:42px">I'll use <b class="f mono">order_status</b></div>
+<div class="note" data-at="1+0.2" style="left:84px;top:1265px">Chat shown is an illustration</div>
+</section>
+
+<section data-scene="5">
+<div class="step">STEP 3</div><h1>Run it <em>and ask</em></h1>
+<div class="code" data-at="0+0.3" style="top:560px"><div><span style="color:var(--dim)"># last line of server.py</span></div><div><b class="f">mcp.run</b>()</div></div>
+<div class="code term" data-at="1+0.6" style="top:800px;height:370px"><div><span style="color:var(--dim)">$</span> python ask.py</div><div class="s big" data-at="2+0">Shipped</div></div>
+<div class="note" data-at="1+0.6" style="left:84px;top:1205px">ask.py is a small test client. Code in description.</div>
+</section>
+
+<section data-scene="6">
+<h1 style="top:430px"><span style="font-size:52px;letter-spacing:0;color:var(--dim)">Next episode</span><br>Connect it to <em>Claude Desktop</em></h1>
+<svg><path data-draw data-at="0+0.7" stroke="#ffcf33" d="M480 1060 H600"/></svg>
+<div class="box hot" data-at="0+0.3" style="left:80px;top:980px;width:400px;height:160px">Your server</div>
+<div class="box" data-at="0+1.0" style="left:600px;top:980px;width:400px;height:160px">Claude Desktop</div>
+</section>
+
+<div id="caption"></div><div id="bar"></div>
+</body></html>
